@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  color: #666;
+  background-color: #fff;
+  font-size: 16px;
+}
+
+.hero {
+  background-color: #556b2f;
+  padding: 40px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.logo {
+  width: 160px;
+}
+
+.hero-title {
+  margin: 40px 0 20px;
+  color: #fff;
+  font-family: 'Lora', serif;
+  font-size: 55px;
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  margin: 0 0 40px;
+  color: #fff;
+}
+
+.hero-btn {
+  background-color: #8fbc8f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 30px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 100px 20px;
+  flex-wrap: wrap;
+}
+
+.about-img {
+  width: 500px;
+  max-width: 100%;
+  border: 5px solid #556b2f;
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+.founder {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.books {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f5f5f5;
+  padding: 100px 20px;
+}
+
+.books-list {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.book-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px 20px;
+}
+
+.book-img {
+  height: 200px;
+  width: auto;
+}
+
+.book-title {
+  margin: 10px 0 5px;
+  font-weight: 700;
+}
+
+.book-author {
+  margin: 2px 0;
+}
+
+.book-price {
+  margin: 0;
+  font-weight: 700;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #556b2f;
+  color: #fff;
+  padding: 100px 20px;
+}
+
+.footer-desc {
+  max-width: 600px;
+  text-align: center;
+  margin: 0 0 20px;
+}
+
+.highlight {
+  color: #8fbc8f;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-label {
+  margin: 20px 0 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.form-input {
+  width: 300px;
+  height: 36px;
+  padding: 0 10px;
+  background-color: #fff;
+  color: #333;
+  border: 1px solid #8fbc8f;
+  border-radius: 4px;
+}
+
+.submit-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #8fbc8f;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Книжковий Рай</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="hero">
+    <img class="logo" src="logo.png" alt="Логотип Книжковий Рай">
+    <h1 class="hero-title">Книжковий Рай</h1>
+    <h2 class="hero-subtitle">Відкрий для себе наступну чудову книгу</h2>
+    <button class="hero-btn" type="button">Дізнатися більше</button>
+  </main>
+
+  <section class="about">
+    <img class="about-img" src="library.jpg" alt="Бібліотека">
+    <div class="about-text">
+      <h3 class="about-label">Ласкаво просимо до Книжкового Раю</h3>
+      <h3 class="section-title">Про нашу бібліотеку</h3>
+      <p class="about-desc">Опис бібліотеки та атмосфери читання.</p>
+      <p class="about-desc">Засновник: <span class="founder">Іван Іваненко</span></p>
+    </div>
+  </section>
+
+  <section class="books">
+    <h3 class="section-title">Рекомендовані книги</h3>
+    <div class="books-list">
+      <div class="book-card">
+        <img class="book-img" src="book1.jpg" alt="Книга 1">
+        <h4 class="book-title">Назва книги 1</h4>
+        <p class="book-author">Автор 1</p>
+        <p class="book-price">250 грн</p>
+      </div>
+      <div class="book-card">
+        <img class="book-img" src="book2.jpg" alt="Книга 2">
+        <h4 class="book-title">Назва книги 2</h4>
+        <p class="book-author">Автор 2</p>
+        <p class="book-price">280 грн</p>
+      </div>
+      <div class="book-card">
+        <img class="book-img" src="book3.jpg" alt="Книга 3">
+        <h4 class="book-title">Назва книги 3</h4>
+        <p class="book-author">Автор 3</p>
+        <p class="book-price">300 грн</p>
+      </div>
+      <div class="book-card">
+        <img class="book-img" src="book4.jpg" alt="Книга 4">
+        <h4 class="book-title">Назва книги 4</h4>
+        <p class="book-author">Автор 4</p>
+        <p class="book-price">260 грн</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <h3 class="section-title title">Підписка на новини</h3>
+    <p class="footer-desc">
+      <span class="highlight">Отримуйте новинки.</span><br>
+      Залиште контакти для розсилки.
+    </p>
+    <form class="subscribe-form" action="#">
+      <p class="form-label">Ім'я</p>
+      <input class="form-input" type="text" id="name" name="name">
+
+      <p class="form-label">Email</p>
+      <input class="form-input" type="email" id="email" name="email">
+
+      <p class="form-label">Телефон</p>
+      <input class="form-input" type="tel" id="phone" name="phone">
+
+      <button class="submit-btn" type="submit">Підписатися</button>
+    </form>
+  </footer>
+</body>
+</html>
